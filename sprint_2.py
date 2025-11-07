@@ -82,7 +82,6 @@ def draw_ghost(ghost):
     y = ghost['y']
     letter = ghost['letter']
     
-    # Position ghost image
     t.goto(x, y)
     t.showturtle()
     
@@ -139,7 +138,6 @@ screen.listen()
 # Initialize spawn timer
 last_spawn_time = time.time()
 
-# Start game loop
 game_loop()
 
 screen.mainloop()
